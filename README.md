@@ -123,17 +123,18 @@ where every new version is published with its release notes. They update themsel
 
 | System | Download |
 |---|---|
-| Mac (macOS 15+) | [Termina DMG](https://github.com/kikoz85/Termina/releases/download/v1.0.0/Termina-1.0.0.dmg), signed and notarized by Apple |
-| Windows x64 and ARM64 | [Microsoft Store](https://apps.microsoft.com/detail/9N23NZWQ1Q40) (*Termina - SSH Client*, available after Microsoft's review) |
-| Windows x64 | [Installer](https://github.com/kikoz85/Termina/releases/download/v1.0.0/Termina-1.0.0-windows-x64-setup.exe) |
-| Windows ARM64 | [Installer](https://github.com/kikoz85/Termina/releases/download/v1.0.0/Termina-1.0.0-windows-arm64-setup.exe) |
-| Linux x64 | [.deb](https://github.com/kikoz85/Termina/releases/download/v1.0.0/termina_1.0.0_amd64.deb) · [.tar.gz](https://github.com/kikoz85/Termina/releases/download/v1.0.0/Termina-1.0.0-linux-x64.tar.gz) |
-| Linux ARM64 | [.deb](https://github.com/kikoz85/Termina/releases/download/v1.0.0/termina_1.0.0_arm64.deb) · [.tar.gz](https://github.com/kikoz85/Termina/releases/download/v1.0.0/Termina-1.0.0-linux-arm64.tar.gz) |
-| Android | [APK](https://github.com/kikoz85/Termina/releases/download/v1.0.0/Termina-1.0.0-android-arm64.apk) (most phones and tablets); older 32-bit devices and x86_64 on the [release page](https://github.com/kikoz85/Termina/releases/latest) |
+| Mac (macOS 15+) | [Termina DMG](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1.dmg), signed and notarized by Apple |
+| Windows x64 and ARM64 | [Microsoft Store](https://apps.microsoft.com/detail/9N23NZWQ1Q40) (*Termina - SSH Client*) |
+| Windows x64 | [Installer](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-windows-x64-setup.exe) |
+| Windows ARM64 | [Installer](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-windows-arm64-setup.exe) |
+| Linux x64 | [.deb](https://github.com/kikoz85/Termina/releases/download/v1.0.1/termina_1.0.1_amd64.deb) · [.tar.gz](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-linux-x64.tar.gz) |
+| Linux ARM64 | [.deb](https://github.com/kikoz85/Termina/releases/download/v1.0.1/termina_1.0.1_arm64.deb) · [.tar.gz](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-linux-arm64.tar.gz) |
+| Linux (Snap Store) | [snapcraft.io/termina](https://snapcraft.io/termina), x64 and ARM64: `sudo snap install termina` |
+| Android | [APK](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-android-arm64.apk) (most phones and tablets); older 32-bit devices and x86_64 on the [release page](https://github.com/kikoz85/Termina/releases/latest) |
 
 - **Windows**: installs for your user, no administrator needed. The installer is not signed with a certificate yet,
   so SmartScreen may warn you: choose *More info › Run anyway*.
-- **Linux**: `sudo apt install ./termina_<version>_amd64.deb`, or extract the `.tar.gz` anywhere and run `termina`.
+- **Linux**: `sudo snap install termina`, or `sudo apt install ./termina_<version>_amd64.deb`, or extract the `.tar.gz` anywhere and run `termina`.
   Passwords and keys go to the GNOME or KDE keyring.
 - **Android**: open the APK and allow installing from that source.
 
