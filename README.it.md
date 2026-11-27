@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6830913709"><img src="https://img.shields.io/badge/App_Store-iPhone_%26_iPad-0D96F6?logo=appstore&logoColor=white" alt="Scarica dall'App Store"></a>
+  <a href="https://apps.apple.com/app/id6830913709"><img src="https://img.shields.io/badge/App_Store-iPhone%2C_iPad_e_Mac-0D96F6?logo=appstore&logoColor=white" alt="Scarica dall'App Store"></a>
   <a href="https://github.com/kikoz85/Termina/releases/latest"><img src="https://img.shields.io/github/v/release/kikoz85/Termina?label=download&color=2ED3B7" alt="Download"></a>
   <a href="https://www.enricofanucchi.com/it/app/termina?utm_source=github&utm_campaign=termina"><img src="https://img.shields.io/badge/website-enricofanucchi.com-F7941D" alt="Website"></a>
   <a href="https://github.com/sponsors/kikoz85"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white" alt="Sostieni Termina su GitHub"></a>
@@ -119,14 +119,15 @@ Windows e Linux è Ctrl.
 
 ## Download
 
-Termina per **iPhone e iPad** è gratis sull'[App Store](https://apps.apple.com/app/id6830913709); la versione per il Mac App Store è in verifica.
-Le versioni per **Mac, Windows, Linux e Android** si scaricano dalla pagina [Releases](https://github.com/kikoz85/Termina/releases)
+Termina per **iPhone, iPad e Mac** è gratis sull'[App Store](https://apps.apple.com/app/id6830913709).
+Le versioni per **Mac (fuori dall'App Store), Windows, Linux e Android** si scaricano dalla pagina [Releases](https://github.com/kikoz85/Termina/releases)
 di questo repository, dove esce ogni nuova versione con le sue note di rilascio. Si aggiornano da sole.
 
 | Sistema | Download |
 |---|---|
 | iPhone e iPad (iOS/iPadOS 17+) | [App Store](https://apps.apple.com/app/id6830913709) (*Termina*) |
-| Mac (macOS 15+) | [DMG di Termina](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1.dmg), firmato e notarizzato da Apple |
+| Mac (macOS 15+) | [Mac App Store](https://apps.apple.com/app/id6830913709) (*Termina*) |
+| Mac (macOS 15+), fuori dall'App Store | [DMG di Termina](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1.dmg), firmato e notarizzato da Apple |
 | Windows x64 e ARM64 | [Microsoft Store](https://apps.microsoft.com/detail/9N23NZWQ1Q40) (*Termina - SSH Client*) |
 | Windows x64 | [Installer](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-windows-x64-setup.exe) |
 | Windows ARM64 | [Installer](https://github.com/kikoz85/Termina/releases/download/v1.0.1/Termina-1.0.1-windows-arm64-setup.exe) |
